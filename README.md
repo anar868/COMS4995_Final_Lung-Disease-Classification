@@ -150,7 +150,7 @@ The expected directory structure is:
 
 ```text
 data/
-└── CheXpert-v1.0-small/
+└── chexpert/
     ├── train/
     ├── valid/
     ├── train.csv
