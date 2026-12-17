@@ -143,6 +143,7 @@ cd data
 wget -c "https://huggingface.co/okamiwaw/globalmodel/resolve/b24ce03feb689319f4a36a2804307b0531b0327a/CheXpert-v1.0-small.zip"
 
 unzip -nq CheXpert-v1.0-small.zip
+mv CheXpert-v1.0-small chexpert
 ```
 
 The expected directory structure is:
