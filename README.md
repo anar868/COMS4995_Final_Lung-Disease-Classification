@@ -3,6 +3,10 @@
 COMS 4995 - Deep Learning for Computer Vision, Columbia University
 Anar Mammadov (am7245)
 
+## Project Overview
+
+This project is about multi-label chest X-ray disease classification. Two models, with and without metadata are trained and compared to state of the art models. Cross-dataset evaluation is used with the models trained on CheXpert and tested on NIH ChestX-ray14. The project also includes demographic performance analysis and Grad-CAM visualisation.
+
 ### Interactive Demo
 
 The demo does not require the full datasets or retraining the models. 
