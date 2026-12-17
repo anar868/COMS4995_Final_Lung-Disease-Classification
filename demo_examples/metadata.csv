@@ -1,0 +1,6 @@
+File,Original Image,Age,Sex,Ground Truth
+Atelectasis.png,00029464_015.png,60,Female,"Atelectasis, Pleural Effusion"
+Cardiomegaly.png,00004893_085.png,35,Male,Cardiomegaly
+Consolidation.png,00013993_067.png,42,Male,Consolidation
+Edema.png,00009138_028.png,68,Male,"Consolidation, Edema"
+Pleural_Effusion.png,00003072_028.png,51,Male,Pleural Effusion
